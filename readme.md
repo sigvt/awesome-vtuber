@@ -138,6 +138,7 @@ A curated list of awesome Vtuber-related projects. OSS comes first.
 - [youtube-lv](https://github.com/phillychi3/youtube_lv) - get the youtube live status
 - [Alkonost](https://github.com/Asapin/alkonost) - Simple spam detector for YouTube chats with different UI options
 - [Ex-Holodex](https://github.com/DaniruKun/ex-holodex) - Elixir client library for the [Holodex API](https://holodex.stoplight.io)
+- [Digital Human Live Games](https://github.com/sikongrufeng/digital-human-live-games) - Offline Python toolkit for turning Chinese chat commands into interactive text cards for OBS via JSON Lines.
 
 ## Misc
 
